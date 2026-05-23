@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "..\\First website"
+		}
+	],
+	"settings": {
+		"vscode_vibrancy.enableAutoTheme": true
+	}
+}
